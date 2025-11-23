@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menús Bootstrap Multinivel</title>
+
+    <!-- Bootstrap CSS -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+    
+</head>
+
+<style>
+     dropdown-menu {
+        color:darkgrey
+    }
+</style>
+
+<body class = "bg-light text-white">
+
+    <div class="container mt-4 d-flex flex-wrap gap-3">
+
+        <!-- Menu 1 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                1. Salidas a pantalla
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="1. salidas a pantalla/bienvenida.html">bienvenida.html</a></li>
+                <li><a class="dropdown-item" href="1. salidas a pantalla/holaMundo.html">holaMundo.html</a></li>
+                <li><a class="dropdown-item" href="1. salidas a pantalla/nombrePrompt.html">nombrePrompt.html</a></li>
+                <li><a class="dropdown-item" href="1. salidas a pantalla/sumaNumeros.html">sumaNumeros.html</a></li>
+                <li><a class="dropdown-item" href="1. salidas a pantalla/variableConsola.html">variableConsola.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 2 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                2. Variables
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="2. variables/tresVariables.html">tresVariables.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/valorPi.html">valorPi.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/varaible6.html">varaible6.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/variable1.html">variable1.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/variable2.html">variable2.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/variable3.html">variable3.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/variable4.html">variable4.html</a></li>
+                <li><a class="dropdown-item" href="2. variables/variable5.html">variable5.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 3 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                3. Funciones
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="3. Funciones/funcion1.html">funcion1.html</a></li>
+                <li><a class="dropdown-item" href="3. Funciones/funcion2.html">funcion2.html</a></li>
+                <li><a class="dropdown-item" href="3. Funciones/funcion3.html">funcion3.html</a></li>
+                <li><a class="dropdown-item" href="3. Funciones/funcion4.html">funcion4.html</a></li>
+                <li><a class="dropdown-item" href="3. Funciones/funcion5.html">funcion5.html</a></li>
+                <li><a class="dropdown-item" href="3. Funciones/funcion6.html">funcion6.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 4 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                4. Estructuras condicionales
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon1.html">escon1.html</a></li>
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon2.html">escon2.html</a></li>
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon3.html">escon3.html</a></li>
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon4.html">escon4.html</a></li>
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon5.html">escon5.html</a></li>
+                <li><a class="dropdown-item" href="4. Estructuras condicionales (if, if else, switch, operador ternario)/escon6.html">escon6.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 5 (con submenus) -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                5. Condicionales
+            </button>
+            <ul class="dropdown-menu">
+                <li class="dropend">
+                    <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">5.1 if</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5. Condicionales/5.1 if/if1.html">if1.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.1 if/if2.html">if2.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.1 if/if3.html">if3.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.1 if/if4.html">if4.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.1 if/if5.html">if5.html</a></li>
+                    </ul>
+                </li>
+                <li class="dropend">
+                    <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">5.2if else</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5. Condicionales/5.2if else/ifelse1.html">ifelse1.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.2if else/ifelse2.html">ifelse2.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.2if else/ifelse3.html">ifelse3.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.2if else/ifelse4.html">ifelse4.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.2if else/ifelse5.html">ifelse5.html</a></li>
+                    </ul>
+                </li>
+                <li class="dropend">
+                    <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">5.3operador ternario</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5. Condicionales/5.3operador ternario/operador1.html">operador1.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.3operador ternario/operador2.html">operador2.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.3operador ternario/operador3.html">operador3.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.3operador ternario/operador4.html">operador4.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.3operador ternario/operador5.html">operador5.html</a></li>
+                    </ul>
+                </li>
+                <li class="dropend">
+                    <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">5.4switch</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5. Condicionales/5.4switch/switch1.html">switch1.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.4switch/switch2.html">switch2.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.4switch/switch3.html">switch3.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.4switch/switch4.html">switch4.html</a></li>
+                        <li><a class="dropdown-item" href="5. Condicionales/5.4switch/switch5.html">switch5.html</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Menu 6 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                6. ciclos
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="6. ciclos/6.1.html">6.1.html</a></li>
+                <li><a class="dropdown-item" href="6. ciclos/6.2.html">6.2.html</a></li>
+                <li><a class="dropdown-item" href="6. ciclos/6.3.html">6.3.html</a></li>
+                <li><a class="dropdown-item" href="6. ciclos/6.4.html">6.4.html</a></li>
+                <li><a class="dropdown-item" href="6. ciclos/6.5.html">6.5.html</a></li>
+                <li><a class="dropdown-item" href="6. ciclos/6.6.html">6.6.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 8 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                8.objetos
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="8.objetos/8.1.html">8.1.html</a></li>
+                <li><a class="dropdown-item" href="8.objetos/8.2.html">8.2.html</a></li>
+                <li><a class="dropdown-item" href="8.objetos/8.3.html">8.3.html</a></li>
+                <li><a class="dropdown-item" href="8.objetos/8.4.html">8.4.html</a></li>
+                <li><a class="dropdown-item" href="8.objetos/8.5.html">8.5.html</a></li>
+                <li><a class="dropdown-item" href="8.objetos/8.6.html">8.6.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 9 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                9. arrays
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="9. arrays/9.1.html">9.1.html</a></li>
+                <li><a class="dropdown-item" href="9. arrays/9.2.html">9.2.html</a></li>
+                <li><a class="dropdown-item" href="9. arrays/9.3.html">9.3.html</a></li>
+                <li><a class="dropdown-item" href="9. arrays/9.4.html">9.4.html</a></li>
+                <li><a class="dropdown-item" href="9. arrays/9.5.html">9.5.html</a></li>
+                <li><a class="dropdown-item" href="9. arrays/9.6.html">9.6.html</a></li>
+            </ul>
+        </div>
+
+        <!-- Menu 10 -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                10. arrays de objetos
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.1.html">10.1.html</a></li>
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.2.html">10.2.html</a></li>
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.3.html">10.3.html</a></li>
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.4.html">10.4.html</a></li>
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.5.html">10.5.html</a></li>
+                <li><a class="dropdown-item" href="10. arrays de objetos/10.6.html">10.6.html</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="ratio ratio-16x9 mt-4">
+        <iframe class="" src="welcome.html" id="visor" frameborder="0" allowfullscreen>
+            Aqui se vera mi sitio.
+        </iframe>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Script para manejar clics en el menú y submenús (Versión Simplificada) -->
+    <script>
+        // Espera a que todo el contenido HTML de la página se haya cargado
+        document.addEventListener('DOMContentLoaded', function () {
+
+            
+
+            const enlaces = document.querySelectorAll('.dropdown-item:not(.dropdown-toggle)');
+            
+           
+            const visor = document.getElementById('visor');
+
+           
+            enlaces.forEach(function(enlace) {
+              
+                enlace.addEventListener('click', function (evento) {
+                    
+                    
+                    evento.preventDefault(); 
+                    
+                    
+                    const url = enlace.getAttribute('href');
+                    
+                 
+                    if (url && url !== '#') {
+                        visor.src = url;
+                    }
+                });
+            });
+
+        
+        });
+    </script>
+
+</body>
+</html>
